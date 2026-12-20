@@ -3,9 +3,47 @@
 <style>body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:linear-gradient(160deg,#06351a,#04240f 55%,#02170a);color:#eafff1;line-height:1.65}
 .wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}h1{color:#b7f2cd;letter-spacing:1px}h2{color:#7bf0a4;margin-top:30px}
 a{color:#39e67a}.card{background:rgba(223,247,230,.08);border:1px solid rgba(183,242,205,.30);box-shadow:0 12px 30px rgba(0,0,0,.30);border-radius:18px;padding:18px 20px;margin:16px 0}
-.muted{color:#b9d9c3}.te{border-top:1px dashed #7bf0a466;margin-top:36px;padding-top:8px}li{margin:6px 0}</style></head><body><div class="wrap">
+.muted{color:#b9d9c3}.te{border-top:1px dashed #7bf0a466;margin-top:36px;padding-top:8px}li{margin:6px 0}.preview{display:none}.preview img.post{width:100%;border-radius:14px;display:block}.preview .author{display:flex;gap:12px;align-items:center}.preview .author img{width:52px;height:52px;border-radius:50%;object-fit:cover}.btn{display:inline-block;background:#16a34a;color:#fff!important;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;margin-top:14px}.preview .body{white-space:pre-wrap;font-size:18px}</style></head><body><div class="wrap">
 <img src="logo.jpg" alt="RAVANA ADDA" style="width:130px;height:130px;object-fit:cover;border-radius:22px;border:2px solid #7bf0a4;box-shadow:0 14px 34px rgba(0,0,0,.45);display:block;margin-bottom:14px">
 <h1>RAVANA ADDA</h1>
+<div id="preview" class="card preview"></div>
+<script>
+(function(){
+var SB_URL="https://xypubaqblrkjwdzcmokf.supabase.co";
+var SB_KEY="sb_publishable_5fkBhDEg2R_y23jr-gPipA_CDE4kgr3";
+var q=new URLSearchParams(location.search);
+var post=q.get("post"),user=q.get("user");
+if(!post&&!user)return;
+var box=document.getElementById("preview");box.style.display="block";
+box.innerHTML="<p>Loading preview… / ప్రివ్యూ లోడ్ అవుతోంది…</p>";
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function safeImg(u){u=String(u||"");return (/^https:\/\//.test(u)||/^data:image\/(png|jpe?g|webp);base64,/.test(u))?u:""}
+function rpc(name,body){return fetch(SB_URL+"/rest/v1/rpc/"+name,{method:"POST",headers:{"apikey":SB_KEY,"Authorization":"Bearer "+SB_KEY,"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+function cta(){return '<a class="btn" href="index.html">Open RAVANA ADDA App — Coming Soon / యాప్ త్వరలో వస్తుంది</a>'}
+function fail(){box.innerHTML="<p>This post/profile is private or not available. / ఈ పోస్ట్/ప్రొఫైల్ ప్రైవేట్ లేదా అందుబాటులో లేదు.</p>"+cta()}
+if(post){
+ if(!/^[0-9a-fA-F-]{36}$/.test(post)){fail();return}
+ rpc("public_post_preview",{p_post:post}).then(function(rows){
+  var r=rows&&rows[0];if(!r){fail();return}
+  var av=safeImg(r.author_avatar),img=safeImg(r.image_url);
+  box.innerHTML='<div class="author">'+(av?'<img src="'+esc(av)+'" alt="">':'<img src="logo.jpg" alt="">')+'<div><b>'+esc(r.author_name||r.author_username)+'</b><br><span class="muted">@'+esc(r.author_username)+'</span></div></div>'
+   +(img?'<p><img class="post" src="'+esc(img)+'" alt=""></p>':'')
+   +(r.body?'<p class="body">'+esc(r.body)+'</p>':'')
+   +'<p class="muted">❤️ '+esc(r.likes_count||0)+' likes</p>'+cta();
+  document.title=(r.author_name||"RAVANA ADDA")+" on RAVANA ADDA";
+ }).catch(fail);
+}else{
+ rpc("public_profile_preview",{p_username:user}).then(function(rows){
+  var r=rows&&rows[0];if(!r){fail();return}
+  var av=safeImg(r.avatar_url);
+  box.innerHTML='<div class="author">'+(av?'<img src="'+esc(av)+'" alt="">':'<img src="logo.jpg" alt="">')+'<div><b>'+esc(r.display_name||r.username)+'</b><br><span class="muted">@'+esc(r.username)+'</span></div></div>'
+   +(r.bio?'<p class="body">'+esc(r.bio)+'</p>':'')
+   +'<p class="muted">'+esc(r.followers_count||0)+' followers • '+esc(r.posts_count||0)+' posts</p>'+cta();
+  document.title="@"+r.username+" on RAVANA ADDA";
+ }).catch(fail);
+}
+})();
+</script>
 <div class="card"><p>A simple social app for photo posts and text posts, following creators, and safe chatting. No reels. No live.</p>
 <p><a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Use</a> • <a href="support.html">Support</a></p>
 <p class="muted">Contact: <a href="mailto:ravanaadda.support@gmail.com">ravanaadda.support@gmail.com</a></p></div>
