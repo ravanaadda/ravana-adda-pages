@@ -19,7 +19,7 @@ box.innerHTML="<p>Loading preview… / ప్రివ్యూ లోడ్ అ
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function safeImg(u){u=String(u||"");return (/^https:\/\//.test(u)||/^data:image\/(png|jpe?g|webp);base64,/.test(u))?u:""}
 function rpc(name,body){return fetch(SB_URL+"/rest/v1/rpc/"+name,{method:"POST",headers:{"apikey":SB_KEY,"Authorization":"Bearer "+SB_KEY,"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
-function cta(){return '<a class="btn" href="index.html">Open RAVANA ADDA App — Coming Soon / యాప్ త్వరలో వస్తుంది</a>'}
+function cta(){return '<a class="btn" href="download.html" style="display:block;text-align:center;background:#16a34a;color:#ffffff;font-size:22px;font-weight:800;padding:18px 24px;border-radius:14px;text-decoration:none;margin-top:16px">⬇️ Android App Download / APK DOWNLOAD చేయండి</a>'}
 function fail(){box.innerHTML="<p>This post/profile is private or not available. / ఈ పోస్ట్/ప్రొఫైల్ ప్రైవేట్ లేదా అందుబాటులో లేదు.</p>"+cta()}
 if(post){
  if(!/^[0-9a-fA-F-]{36}$/.test(post)){fail();return}
@@ -45,6 +45,6 @@ if(post){
 })();
 </script>
 <div class="card"><p>A simple social app for photo posts and text posts, following creators, and safe chatting. No reels. No live.</p>
-<a class="btn" href="index.html">Open RAVANA ADDA App — Coming Soon / యాప్ త్వరలో వస్తుంది</a></div>
+<a class="btn" href="download.html" style="display:block;text-align:center;background:#16a34a;color:#ffffff;font-size:22px;font-weight:800;padding:18px 24px;border-radius:14px;text-decoration:none;margin-top:16px">⬇️ Android App Download / APK DOWNLOAD చేయండి</a></div>
 <p class="muted" style="margin-top:40px">RAVANA ADDA • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Use</a> • <a href="community.html">Community Guidelines</a> • <a href="support.html">Support</a></p>
 </div></body></html>
