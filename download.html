@@ -1,143 +1,18 @@
-<!DOCTYPE html>
-<html lang="te">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RAVANA ADDA — Android App Download</title>
-<meta name="description" content="RAVANA ADDA Telugu social app. Photo posts, text posts, stories, highlights and chat. Download the Android APK.">
-<link rel="icon" href="logo.jpg">
-<style>
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Telugu",sans-serif;background:radial-gradient(1000px 600px at 50% -10%,#14532d 0,#052e16 45%,#02170a 100%);color:#eafff1;line-height:1.6}
-  .wrap{max-width:980px;margin:0 auto;padding:28px 18px 56px}
-  .hero{text-align:center;padding:18px 0 8px}
-  .logo{width:132px;height:132px;object-fit:cover;border-radius:28px;border:3px solid #7bf0a4;box-shadow:0 18px 44px rgba(0,0,0,.5)}
-  h1{margin:16px 0 4px;font-size:clamp(38px,8vw,64px);letter-spacing:2px;color:#fff}
-  .tag{font-size:clamp(18px,4vw,24px);color:#b7f2cd;margin:0 0 6px;font-weight:700}
-  .sub{color:#cdeeda;max-width:640px;margin:0 auto}
-  .download{display:block;max-width:560px;margin:26px auto 10px;background:linear-gradient(180deg,#22c55e,#15803d);color:#fff;text-decoration:none;text-align:center;font-size:clamp(22px,5vw,30px);font-weight:900;padding:20px 22px;border-radius:20px;box-shadow:0 16px 36px rgba(34,197,94,.35),inset 0 1px 0 rgba(255,255,255,.35);border:2px solid #86efac}
-  .download:active{transform:scale(.99)}
-  .meta{text-align:center;color:#a7d8b8;font-size:15px}
-  .iphone{max-width:560px;margin:16px auto 0;text-align:center;background:rgba(255,255,255,.07);border:1px solid rgba(183,242,205,.35);border-radius:16px;padding:14px 16px;color:#eafff1}
-  .invite{max-width:560px;margin:22px auto 0;text-align:center;background:rgba(34,197,94,.14);border:2px solid #7bf0a4;border-radius:18px;padding:20px}
-  .invite[hidden]{display:none}
-  .invite h2{color:#7bf0a4;margin:0 0 10px;font-size:clamp(20px,5vw,26px)}
-  .invite-code{display:block;font-size:clamp(24px,6vw,34px);font-weight:900;letter-spacing:2px;color:#fff;background:rgba(0,0,0,.35);border:1px dashed #7bf0a4;border-radius:12px;padding:10px;margin:12px 0;word-break:break-all}
-  .invite button,.invite .open-app{display:inline-block;margin:6px;padding:12px 18px;border-radius:12px;font-size:17px;font-weight:800;cursor:pointer;text-decoration:none}
-  .invite button{background:#fff;color:#14532d;border:0}
-  .invite .open-app{background:#22c55e;color:#fff;border:2px solid #86efac}
-  .invite ol{text-align:left;margin:14px 0 0;padding-left:22px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:34px}
-  .card{background:rgba(223,247,230,.08);border:1px solid rgba(183,242,205,.28);border-radius:18px;padding:18px 20px}
-  .card h2,.card h3{color:#7bf0a4;margin:0 0 8px}
-  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:18px}
-  .shots figure{margin:0;text-align:center}
-  .shots img{width:100%;max-width:260px;border-radius:22px;border:2px solid rgba(183,242,205,.4);box-shadow:0 14px 34px rgba(0,0,0,.45)}
-  .shots figcaption{color:#b9d9c3;margin-top:8px;font-weight:700}
-  ol li{margin:8px 0}
-  .warn{border-color:rgba(253,224,71,.55);background:rgba(253,224,71,.08)}
-  .warn h3{color:#fde047}
-  footer{text-align:center;color:#9fc7ab;margin-top:40px;font-size:15px}
-  footer a{color:#39e67a}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <section class="hero">
-    <img class="logo" src="logo.jpg" alt="RAVANA ADDA logo">
-    <h1>RAVANA ADDA</h1>
-    <p class="tag">తెలుగు Social App</p>
-    <p class="sub">Photo posts, text posts, stories, highlights, follow, like, comment and chat — simple గా, safe గా.</p>
-
-    <div class="invite" id="group-invite" hidden>
-      <h2>You are invited to join a group/channel on RAVANA ADDA</h2>
-      <p>Your invite code is:</p>
-      <span class="invite-code" id="invite-code"></span>
-      <button type="button" id="copy-code">Copy code</button>
-      <a class="open-app" id="open-app" href="#">Open in RAVANA ADDA app</a>
-      <p id="copy-status" aria-live="polite"></p>
-      <ol>
-        <li>Download and install the RAVANA ADDA app using the Android download button below.</li>
-        <li>Open the app and log in (login) to your account.</li>
-        <li>Then reopen this invite link and tap <b>Open in RAVANA ADDA app</b>, or paste the code in <b>Discover</b> in the app to join the group/channel.</li>
-      </ol>
-    </div>
-
-    <a class="download" href="RAVANA-ADDA.apk" download>⬇️ Android App Download<br><span style="font-size:.62em;font-weight:800">APK DOWNLOAD చేయండి</span></a>
-    <p class="meta">Android earning test APK • Version 1.0 (Build 42 / v42) • Size 1.29 MB (1,349,143 bytes) • Free</p>
-
-    <div class="iphone">🍎 <b>iPhone:</b> App Store లో త్వరలో వస్తుంది. ఇప్పుడు Android APK మాత్రమే download చేయగలరు.</div>
-  </section>
-
-  <section class="shots" aria-label="App screenshots">
-    <figure><img src="home.png" alt="RAVANA ADDA home feed"><figcaption>Home Feed</figcaption></figure>
-    <figure><img src="create.png" alt="Create a post in RAVANA ADDA"><figcaption>Create Post</figcaption></figure>
-    <figure><img src="chat.png" alt="Chat in RAVANA ADDA"><figcaption>Chat</figcaption></figure>
-  </section>
-
-  <section class="grid">
-    <div class="card">
-      <h3>App లో ఏముంది?</h3>
-      <ul>
-        <li>Photo posts &amp; text posts</li>
-        <li>Stories &amp; highlights</li>
-        <li>Follow, like, comment, share</li>
-        <li>Chat requests తో safe chat</li>
-        <li>తెలుగు / English language</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>ఎలా install చేయాలి?</h3>
-      <ol>
-        <li>పైన green <b>Download</b> button నొక్కండి.</li>
-        <li>Download అయిన <b>RAVANA-ADDA.apk</b> file open చేయండి.</li>
-        <li>Phone “Install unknown apps” అడిగితే, ఈ browser కి <b>Allow</b> ఇవ్వండి.</li>
-        <li>Warning వస్తే, <b>More details</b> నొక్కి <b>Install anyway</b> ఎంచుకోండి.</li><li><b>Install</b> నొక్కి, app open చేసి register అవ్వండి.</li>
-      </ol>
-    </div>
-    <div class="card"><h3>Earning &amp; UPI Privacy/Terms</h3><p>Eligibility: 5,000 real followers + 10,000 real likes + system approval. Minimum payout Rs.1,000 (₹1,000). Eligibility is checked daily at 12 AM. Balance remains ₹0 until ads/revenue start. No earning is guaranteed. Fake followers, fake likes and fake engagement are excluded and do not count.</p><p>UPI details are asked only after you are eligible and approved. We will never ask for your UPI PIN, password or OTP; never share them. Payouts are subject to payout verification. Fraud, fake engagement or misuse can lead to earning removal and account ban.</p><p>See <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>. Help: <a href="mailto:ravanaadda.support@gmail.com">ravanaadda.support@gmail.com</a></p><h3 style="display:none"></h3><p>ఇది earning test APK మాత్రమే. <b>Money guarantee లేదు.</b> Earning eligibility కోసం <b>5,000 real followers + 10,000 real likes + system approval</b> అవసరం. Minimum payout <b>₹1,000</b>. Ads ఇంకా start కాలేదు, కాబట్టి balance <b>₹0</b> గా ఉండవచ్చు.</p></div><div class="card"><h3>Help / Support</h3><p>సహాయం కోసం email చేయండి: <a href="mailto:ravanaadda.support@gmail.com">ravanaadda.support@gmail.com</a></p><p>iPhone version త్వరలో వస్తుంది. ఇప్పుడు Android APK మాత్రమే available.</p></div><div class="card warn">
-      <h3>⚠️ ముఖ్యం</h3>
-      <p>RAVANA ADDA APK ఈ official page నుంచి మాత్రమే download చేయండి. వేరే websites / వేరే persons పంపిన APK files install చేయకండి. Password / OTP ఎవరికీ చెప్పకండి.</p>
-    </div>
-  </section>
-
-  <footer>
-    RAVANA ADDA •
-    <a href="https://ravanaadda.github.io/ravana-adda-pages/privacy.html">Privacy Policy</a> •
-    <a href="https://ravanaadda.github.io/ravana-adda-pages/terms.html">Terms</a> •
-    <a href="https://ravanaadda.github.io/ravana-adda-pages/community.html">Community Guidelines</a> •
-    <a href="https://ravanaadda.github.io/ravana-adda-pages/support.html">Support</a> • Help: <a href="mailto:ravanaadda.support@gmail.com">ravanaadda.support@gmail.com</a>
-  </footer>
-</div>
-<script>
-(function(){
-  var code = new URLSearchParams(window.location.search).get('join');
-  if (!code || !code.trim()) return;
-  code = code.trim();
-  var invite = document.getElementById('group-invite');
-  var codeEl = document.getElementById('invite-code');
-  var openApp = document.getElementById('open-app');
-  var copyBtn = document.getElementById('copy-code');
-  var status = document.getElementById('copy-status');
-  codeEl.textContent = code;
-  openApp.href = 'ravanaadda://open?join=' + encodeURIComponent(code);
-  invite.hidden = false;
-  copyBtn.addEventListener('click', function(){
-    function done(){ status.textContent = 'Code copied: ' + code; }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(code).then(done, function(){ fallback(); });
-    } else { fallback(); }
-    function fallback(){
-      var ta = document.createElement('textarea');
-      ta.value = code;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand('copy'); } catch(e) {}
-      document.body.removeChild(ta);
-      done();
-    }
-  });
-})();
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RAVANA ADDA — Android App Download</title><meta name="description" content="Download the official RAVANA ADDA Android app, Build 43 / v43, free from ravanaadda.com."><meta property="og:title" content="RAVANA ADDA — Android App Download"><meta property="og:description" content="Download the official RAVANA ADDA Android app, Build 43 / v43, free from ravanaadda.com."><meta property="og:type" content="website"><meta property="og:url" content="https://ravanaadda.com/"><meta property="og:image" content="https://ravanaadda.com/logo.jpg"><meta name="theme-color" content="#0b1020"><link rel="icon" href="logo.jpg"><style>*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b1020;color:#f4f6ff;line-height:1.6}a{color:#8fd3ff}header{position:sticky;top:0;background:rgba(11,16,32,.96);border-bottom:1px solid #26304d;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;z-index:5}.brand{display:flex;align-items:center;gap:12px;font-weight:900}.brand img{width:44px;height:44px;border-radius:12px;object-fit:cover}nav a{margin-left:16px;text-decoration:none;color:#dbe6ff}main{max-width:1100px;margin:auto;padding:28px 20px 50px}.hero{text-align:center;padding:34px 18px;background:linear-gradient(160deg,#16213f,#10182e);border:1px solid #2b3a63;border-radius:24px}.hero img.logo{width:150px;height:150px;border-radius:32px;object-fit:cover}h1{font-size:clamp(38px,7vw,68px);margin:16px 0 4px}.tag{font-size:clamp(18px,3vw,25px);color:#c9d6ff;margin:0}.download{display:block;max-width:560px;margin:28px auto 10px;background:#16a34a;color:#fff;text-decoration:none;font-size:clamp(22px,4vw,32px);font-weight:900;padding:20px 18px;border-radius:18px;text-align:center}.download span{font-size:.62em}.meta{color:#b9c6e8;text-align:center}.iphone{display:inline-block;margin-top:8px;border:1px solid #43527a;border-radius:999px;padding:8px 16px}section{margin-top:38px}h2{font-size:30px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:#131c33;border:1px solid #2b3a63;border-radius:18px;padding:20px}.card p{color:#c9d6ff}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.shots figure{margin:0;text-align:center}.shots img{width:100%;max-width:320px;border-radius:22px;border:1px solid #2b3a63}.note{background:#1a2440;border-left:5px solid #f5b301;border-radius:14px;padding:18px 20px}details{background:#131c33;border:1px solid #2b3a63;border-radius:14px;padding:16px 18px;margin:12px 0}summary{font-weight:800;cursor:pointer}footer{border-top:1px solid #26304d;padding:28px 20px;text-align:center;color:#b9c6e8}footer a{margin:0 10px}.steps li{margin:10px 0}@media(max-width:640px){nav{display:none}}</style></head><body><header><div class="brand"><img src="logo.jpg" alt="RAVANA ADDA logo">RAVANA ADDA</div><nav><a href="index.html#features">Features</a><a href="index.html#earning">Earning</a><a href="index.html#faq">FAQ</a><a href="download.html">Download</a></nav></header><main><div class="hero"><img class="logo" src="logo.jpg" alt="RAVANA ADDA"><h1>RAVANA ADDA</h1><p class="tag">Telugu Social App</p>
+<div id="joinBox"></div>
+<a class="download" href="RAVANA-ADDA.apk" download>⬇️ Android App Download<br><span>APK DOWNLOAD చేయండి</span></a>
+<p class="meta">Android app • Version 1.0 (Build 43 / v43) • Size 3.30 MB (3,457,140 bytes) • Free</p>
+<div class="iphone">🍎 iPhone app — Coming Soon on the App Store</div></div>
+<section><h2>How to install</h2><ol class="steps">
+<li>Tap the green <strong>Android App Download</strong> button above.</li>
+<li>Open the downloaded <strong>RAVANA-ADDA.apk</strong> file.</li>
+<li>If Android shows an <strong>unknown app</strong> warning, tap <strong>Settings</strong>, allow installs from your browser, then come back.</li>
+<li>Tap <strong>Install anyway</strong>, then <strong>Open</strong>.</li>
+<li>Log in with your own Gmail. Never share your password or OTP with anyone.</li></ol>
+<div class="note"><p><strong>Why the warning?</strong> Android shows it for apps installed directly from a website instead of an app store. Install only from this official page: <strong>ravanaadda.com</strong>. Do not install APK files sent by strangers.</p></div></section>
+<section><h2>See the app</h2><div class="shots"><figure><img src="home.png" alt="RAVANA ADDA home feed"><figcaption>Home feed</figcaption></figure><figure><img src="create.png" alt="Create a post in RAVANA ADDA"><figcaption>Create a post</figcaption></figure><figure><img src="chat.png" alt="Chat in RAVANA ADDA"><figcaption>Chat</figcaption></figure></div></section>
+<section id="earning"><h2>Earning — clear and honest</h2><div class="note"><p>Eligibility: <strong>5,000 real followers + 10,000 real likes + system approval</strong>. Minimum payout <strong>₹1,000</strong>, daily update at <strong>12:00 AM</strong>. Balance stays <strong>₹0.00</strong> until ads are live and real revenue is verified. Earning is <strong>not guaranteed</strong>; fake followers, fake likes and spam do not count.</p></div></section>
+</main><script>
+const code=new URLSearchParams(location.search).get('join');
+if(code){document.getElementById('joinBox').innerHTML='<div class="note"><p>You were invited to a group or channel.</p><p>Invite code: <strong></strong></p><p>Install the app, log in, then open Discover and paste this code to join.</p></div>';document.querySelector('#joinBox strong').textContent=code;}
+</script><footer><p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="community.html">Community Guidelines</a><a href="support.html">Support</a></p><p>Help: <a href="mailto:ravanaadda.support@gmail.com">ravanaadda.support@gmail.com</a></p><p>© 2026 RAVANA ADDA. All rights reserved.</p></footer></body></html>
